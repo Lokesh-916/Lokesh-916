@@ -11,11 +11,13 @@
 </p>
 
 ---
+
 ## 🧾 About Me
 
 ### **Professionally**
 
 * I enjoy building AI systems that think in steps, act with context, and behave predictably.
+* Currently exploring **LLM knowledge unlearning through mechanistic interpretability**, focusing on understanding and controlling how knowledge is represented within language models.
 * My work style: structured, fast, and always grounded in measurable improvement.
 * I prefer clarity over complexity — simple systems that scale elegantly.
 
@@ -29,6 +31,13 @@
 ---
 
 ## 💼 Experience
+
+### **AI Intern — Forage AI (2026)**
+
+* Worked on an **AI-driven extraction agent** processing crawler outputs for private equity portfolio intelligence.
+* Identified recurring extraction failures and developed **agentic fixes, supporting agents, and workflow improvements** to improve reliability.
+* Integrated **JEV** into the extraction workflow to better handle the requirements of the use case.
+* Evaluated **state-of-the-art LLMs** across real-world extraction scenarios to identify models and approaches best suited for the pipeline.
 
 ### **AI Intern — Infosys Springboard (Nov 2025 - Jan 2026)**
 
@@ -114,7 +123,6 @@
 </div>
 
 ---
-
 
 ## 🌐 Connect
 
