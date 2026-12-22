@@ -125,14 +125,14 @@ It builds on the MR. Video paper, which is included in the repo.
 
 ## Where I have worked
 
-| | | |
-| --- | --- | --- |
-| **Forage AI** | AI Developer Intern | Jun 2026 to Jun 2027 |
-| | I study where extraction agents fail and restructure the workflow around those failures, benchmark LLMs on real jobs, and catch hallucinated, duplicate and missing entities | AutoGen, Python, SQL |
-| **Infosys SpringBoard** | AI Intern | Nov 2025 to Jan 2026 |
-| | Built MelodAI in an eight-week mentored project | PyTorch, MusicGen, Flask |
-| **Samsung Innovation Campus** | AI Intern | Dec 2024 to Mar 2025 |
-| | Machine learning and deep learning training, finished with the speaker recognition capstone | TensorFlow, NumPy, Pandas |
+**Forage AI**, AI Developer Intern, Jun 2026 to Jun 2027<br>
+I study where extraction agents fail and restructure the workflow around those failures, benchmark current LLMs on real jobs, and catch hallucinated, duplicate and missing entities. Python, AutoGen, SQL.
+
+**Infosys SpringBoard**, AI Intern, Nov 2025 to Jan 2026<br>
+Built MelodAI, which turns a described mood into original music, in an eight-week mentored project. PyTorch, MusicGen, Flask.
+
+**Samsung Innovation Campus**, AI Intern, Dec 2024 to Mar 2025<br>
+Machine learning and deep learning training, finished with the speaker recognition capstone. TensorFlow, NumPy, Pandas.
 
 ## Where I have studied
 
