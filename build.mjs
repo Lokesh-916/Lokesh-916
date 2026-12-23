@@ -3,7 +3,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const USER = 'Lokesh-916';
-const LINES = ['I build. I learn. I evolve', 'Creating what I wish existed', 'Data Science | CV | Agents', 'Built by Discipline, Powered by Curiosity'];
+const LINES = ['I build. I learn. I evolve', 'Creating what I wish existed', 'Data Science | Agents', 'Built by Discipline, Powered by Curiosity'];
 const W = 1200;
 
 const THEMES = {
@@ -85,7 +85,7 @@ const icon = (name, x, y, size, fill) => `<path d="${ICONS[name]}" fill="${fill}
 // Every tool sits on its ring twice, so all of them are above the horizon at any time
 const RINGS = [
   ['Python', 'PyTorch', 'LangChain', 'Hugging Face', 'FastAPI'],
-  ['TensorFlow', 'scikit-learn', 'CrewAI', 'Ollama', 'OpenCV', 'React', 'TypeScript', 'Docker'],
+  ['TensorFlow', 'scikit-learn', 'CrewAI', 'Ollama', 'React', 'TypeScript', 'Docker'],
   ['NumPy', 'Pandas', 'Flask', 'Next.js', 'Node.js', 'Express', 'MongoDB', 'MySQL', 'Tailwind', 'Git', 'Linux'],
 ];
 function stack(t) {
@@ -123,7 +123,7 @@ function cluster(t) {
 
 // One row of technologies, with a logo when there is one
 const TECH = {
-  'mr-video': ['Python', 'Ollama', 'Meta:Llama 3.2 Vision', 'OpenCV', 'faster-whisper', 'Linux'],
+  'mr-video': ['Python', 'Ollama', 'Meta:Llama 3.2 Vision', 'faster-whisper', 'Linux'],
   'case-diary': ['Python', 'FastAPI', 'Hindsight', 'gpt-oss-120b', 'Groq'],
   protoflow: ['LLM pipelines', 'Typed schemas'],
   sevasetu: ['React', 'TypeScript', 'FastAPI', 'Docker', 'EasyOCR', 'AWS Bedrock', 'Groq'],
