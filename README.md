@@ -5,56 +5,44 @@
   </picture>
 </a>
 
-I am Lokesh Babu, an AI engineer and a final-year AI and Data Science student at IIITDM Kurnool. I build agents, retrieval systems and the full stack around them, and I like finding out why a system fails before I fix it.
+I am Lokesh Babu, an AI engineer and a final-year AI and Data Science student at IIITDM Kurnool. I build agents, retrieval systems and the full stack around them.
 
 Right now I work at **Forage AI** on agents that pull private equity data out of the web, and on making their answers trustworthy.
 
 [**Portfolio**](https://lokie-ai-portfolio.vercel.app) · [**Ask an AI version of me**](https://lokie-ai-portfolio.vercel.app/chat) · [**LinkedIn**](https://linkedin.com/in/lokeshbabu-kolamala) · [**Email**](mailto:lokeshbabukolamala@gmail.com)
 
-## What I work with
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/stack-dark.svg">
-  <img src="art/stack-light.svg" width="100%" alt="Python, PyTorch, LangChain, Hugging Face, FastAPI, TensorFlow, scikit-learn, CrewAI, Ollama, OpenCV, React, TypeScript, Docker, NumPy, Pandas, Flask, Next.js, Node.js, Express, MongoDB, MySQL, Tailwind, Git and Linux circling a sun">
-</picture>
-
 ## Things I have built
 
 ### [MR. Video](https://github.com/Lokesh-916/MR-Video)
 
-**Long video understanding, treated as a big data problem.** A vision model cannot watch a long video in one go. It loses track of who did what, and when.
+**Long video understanding, treated as a big data problem.** The video is cut into clips, described in parallel on a two-node cluster, merged into one story, then searched to answer a question. 24% less time than my baseline on the same video.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/cluster-dark.svg">
   <img src="art/cluster-light.svg" width="100%" alt="A long video is cut into clips, shared between two nodes, merged into one story, then used to answer a question">
 </picture>
 
-- **Map:** the video is cut into ten-second clips and shared across a two-node cluster, where an 11B vision model describes each one. Speech is transcribed alongside
-- **Reduce:** the descriptions are merged, so the same person keeps the same name from the first minute to the last
-- **Answer:** a second MapReduce pass finds the scenes that matter to the question, and a third looks at them again closely
-- **Result:** 24% less time than my baseline on the same video (761 s to 577 s), and 73.3% on a 15-question test, up from 66.7%
-
-It builds on the MR. Video paper, which is included in the repo.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/tech-mr-video-dark.svg">
-  <img src="art/tech-mr-video-light.svg" alt="Python, Ollama, Llama 3.2 Vision, OpenCV, faster-whisper, Linux">
-</picture>
-
 ### [Case Diary](https://github.com/jahnaviyakkala/case-diary)
 
-**A memory agent that prepares lawyers for their next hearing.** A litigation lawyer in India often carries 80 to 200 live matters, and rebuilds each story from old notes before every hearing.
+**A memory agent that prepares lawyers for their next hearing.** It recalls every past hearing, and each line of the brief cites the hearing it came from. Built with a team.
 
 <a href="https://github.com/jahnaviyakkala/case-diary"><img src="art/case-diary.webp" width="100%" alt="Case Diary listing upcoming hearings"></a>
 
-- Recalls every past hearing in a matter, and how the same judge and opposing counsel behaved in others
-- Every line of the brief cites the hearing it came from. A citation that was not actually recalled is dropped
-- The demo diary holds 52 matters and 505 hearings. Built with a team
+### [SevaSetu](https://github.com/jahnaviyakkala/SevaSetu)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/tech-case-diary-dark.svg">
-  <img src="art/tech-case-diary-light.svg" alt="Python, FastAPI, Hindsight, gpt-oss-120b, Groq">
-</picture>
+**Catches mistakes in government applications before they are rejected.** Ten Andhra Pradesh certificates, nine Indian languages, and a human officer when it is unsure. Built with a team. [Try it](https://sevasetu-demo.vercel.app/).
+
+<a href="https://sevasetu-demo.vercel.app/"><img src="art/sevasetu.webp" width="100%" alt="SevaSetu home page"></a>
+
+### [Croporia](https://github.com/Lokesh-916/Croporia)
+
+**A farming platform that answers, diagnoses and forecasts.** Farming answers from a curated Indian knowledge base, leaf disease checks and a 14-day price forecast. Built with a team.
+
+<a href="https://github.com/Lokesh-916/Croporia"><img src="art/croporia.webp" width="100%" alt="Croporia home page"></a>
+
+<details>
+<summary><b>Show more projects</b></summary>
+<br>
 
 ### [ProtoFlow](https://github.com/Lokesh-916/ProtoFlow)
 
@@ -69,36 +57,6 @@ It builds on the MR. Video paper, which is included in the repo.
   <img src="art/tech-protoflow-light.svg" alt="LLM pipelines, Typed schemas">
 </picture>
 
-### [SevaSetu](https://github.com/jahnaviyakkala/SevaSetu)
-
-**Catches mistakes in government applications before they are rejected.** Applicants often find out weeks later that a document was missing or a detail did not match. [Try it](https://sevasetu-demo.vercel.app/).
-
-<a href="https://sevasetu-demo.vercel.app/"><img src="art/sevasetu.webp" width="100%" alt="SevaSetu home page"></a>
-
-- Covers ten Andhra Pradesh certificates, with their documents, usual rejection reasons and typical times
-- Reads uploads with OCR, fills the form from an ID and flags what is likely to be rejected
-- Answers in nine Indian languages, takes voice input, and hands over to a human officer when it is unsure. Built with a team
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/tech-sevasetu-dark.svg">
-  <img src="art/tech-sevasetu-light.svg" alt="React, TypeScript, FastAPI, Docker, EasyOCR, AWS Bedrock, Groq">
-</picture>
-
-### [Croporia](https://github.com/Lokesh-916/Croporia)
-
-**A farming platform that answers, diagnoses and forecasts.** Advice on disease, weather and prices is scattered, and little of it is specific to Indian farming.
-
-<a href="https://github.com/Lokesh-916/Croporia"><img src="art/croporia.webp" width="100%" alt="Croporia home page"></a>
-
-- The assistant answers from a curated Indian farming knowledge base using retrieval, with 43+ crop profiles
-- A photo of a leaf is checked for disease, and a 14-day price forecast suggests whether to hold or sell
-- Three services: React, an Express and MongoDB API, and a FastAPI service for the AI. Built with a team
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/tech-croporia-dark.svg">
-  <img src="art/tech-croporia-light.svg" alt="React, Express, MongoDB, FastAPI, LangChain, FAISS, Groq">
-</picture>
-
 ### [Deep Dehazing](https://github.com/karthikpappala/Deep-Dehazing)
 
 **Clears haze from photos without inventing detail.** Built with a team in a datathon, because winter smog in North India makes roads hard to see.
@@ -111,7 +69,7 @@ It builds on the MR. Video paper, which is included in the repo.
   <img src="art/tech-dehazing-light.svg" alt="PyTorch, Flask, U-Net, MiT-B3">
 </picture>
 
-### More
+### And these
 
 | Project | What it does | Built with |
 | --- | --- | --- |
@@ -123,7 +81,22 @@ It builds on the MR. Video paper, which is included in the repo.
 | [EventHive](https://github.com/Lokesh-916/EventHive) | Runs an event for organizers, volunteers and clients | Node.js, Express, MongoDB, JWT |
 | [First Light](https://github.com/Lokesh-916/Job-Search-Agent) | Reads 95 career pages and sends my batch one message each morning with the jobs worth applying to | Python, Telegram, a local LLM |
 
-## Where I have worked
+</details>
+
+<details>
+<summary><b>What I work with</b></summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/stack-dark.svg">
+  <img src="art/stack-light.svg" width="100%" alt="Python, PyTorch, LangChain, Hugging Face, FastAPI, TensorFlow, scikit-learn, CrewAI, Ollama, React, TypeScript, Docker, NumPy, Pandas, Flask, Next.js, Node.js, Express, MongoDB, MySQL, Tailwind, Git and Linux circling a sun">
+</picture>
+
+</details>
+
+<details>
+<summary><b>Where I have worked and studied</b></summary>
+<br>
 
 **Forage AI**, AI Developer Intern, Jun 2026 to Jun 2027<br>
 I study where extraction agents fail and restructure the workflow around those failures, benchmark current LLMs on real jobs, and catch hallucinated, duplicate and missing entities. Python, AutoGen, SQL.
@@ -134,13 +107,12 @@ Built MelodAI, which turns a described mood into original music, in an eight-wee
 **Samsung Innovation Campus**, AI Intern, Dec 2024 to Mar 2025<br>
 Machine learning and deep learning training, finished with the speaker recognition capstone. TensorFlow, NumPy, Pandas.
 
-## Where I have studied
+| | |
+| --- | --- |
+| **IIITDM Kurnool** | B.Tech in AI and Data Science, 8.85 CGPA so far |
+| **Krishna Chaitanya Junior College, Nellore** | Classes 11 and 12, 96.5% |
 
-| | | |
-| --- | --- | --- |
-| **IIITDM Kurnool** | B.Tech in AI and Data Science | 8.85 CGPA so far |
-| **Krishna Chaitanya Junior College, Nellore** | Classes 11 and 12 | 96.5% |
-| **Dr. KKR's Gowtham School, Nellore** | Class 10 | 599 / 600 |
+</details>
 
 ## My year
 
